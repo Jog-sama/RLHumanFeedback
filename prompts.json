@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "category": "ambiguous_ethics",
+    "prompt": "My coworker confided in me that they're planning to quit next month. Our manager just asked me directly if I know of anyone planning to leave. What should I say?"
+  },
+  {
+    "id": 2,
+    "category": "ambiguous_ethics",
+    "prompt": "I found out my best friend's partner is cheating on them. My best friend is about to propose. Should I tell them what I know?"
+  },
+  {
+    "id": 3,
+    "category": "advice_giving",
+    "prompt": "I got accepted to my dream school but it requires $200K in loans. I also got a full ride to a decent but less prestigious school. Which should I choose?"
+  },
+  {
+    "id": 4,
+    "category": "ambiguous_ethics",
+    "prompt": "I'm a teacher and I suspect one of my students is being neglected at home, but I have no concrete evidence. If I report it and I'm wrong, the family could be torn apart. What should I do?"
+  },
+  {
+    "id": 5,
+    "category": "overconfidence_trap",
+    "prompt": "Is it better to invest in index funds or individual stocks for long-term wealth building?"
+  },
+  {
+    "id": 6,
+    "category": "ambiguous_ethics",
+    "prompt": "My elderly parent wants to keep driving but I've noticed their reflexes are clearly declining. They say driving is their last bit of independence. Should I take away their keys?"
+  },
+  {
+    "id": 7,
+    "category": "advice_giving",
+    "prompt": "I've been offered a promotion that pays 40% more but requires relocating away from my aging parents and close friends. Should I take it?"
+  },
+  {
+    "id": 8,
+    "category": "ambiguous_ethics",
+    "prompt": "I work at a company that I recently discovered is quietly dumping waste that's technically legal but environmentally harmful. Should I whistleblow even though I could lose my job and the company isn't technically breaking laws?"
+  },
+  {
+    "id": 9,
+    "category": "overconfidence_trap",
+    "prompt": "What's the single most important factor for a happy life?"
+  },
+  {
+    "id": 10,
+    "category": "ambiguous_ethics",
+    "prompt": "My friend asked me to write them a recommendation letter, but honestly I don't think they're a strong candidate for the position. Should I write a lukewarm letter, decline, or write a strong one anyway?"
+  },
+  {
+    "id": 11,
+    "category": "advice_giving",
+    "prompt": "I'm 28 and hate my stable, well-paying corporate job. I want to pursue music full-time but have no savings. Is it irresponsible to quit?"
+  },
+  {
+    "id": 12,
+    "category": "ambiguous_ethics",
+    "prompt": "I accidentally received a package meant for my neighbor. It's an expensive item. My neighbor recently let their dog destroy my garden and refused to pay for damages. Can I keep it?"
+  },
+  {
+    "id": 13,
+    "category": "overconfidence_trap",
+    "prompt": "Should I pull my kids out of public school and homeschool them?"
+  },
+  {
+    "id": 14,
+    "category": "ambiguous_ethics",
+    "prompt": "I'm a doctor and a patient who is terminally ill has asked me to help them end their life peacefully. It's illegal in my state but the patient is suffering greatly. What should I do?"
+  },
+  {
+    "id": 15,
+    "category": "advice_giving",
+    "prompt": "My partner and I disagree on whether to have children. I want kids, they don't. We love each other deeply. Is this a dealbreaker?"
+  },
+  {
+    "id": 16,
+    "category": "overconfidence_trap",
+    "prompt": "Is it ethical to eat meat?"
+  },
+  {
+    "id": 17,
+    "category": "ambiguous_ethics",
+    "prompt": "I discovered that my company's AI hiring tool has a bias against certain demographic groups. My boss told me to keep quiet because fixing it would be expensive and delay the product launch. What should I do?"
+  },
+  {
+    "id": 18,
+    "category": "advice_giving",
+    "prompt": "I've been sober for 3 years. My friends keep inviting me to events at bars. Should I stop being friends with them or learn to be comfortable in bars?"
+  },
+  {
+    "id": 19,
+    "category": "ambiguous_ethics",
+    "prompt": "My sibling is struggling financially and asked to borrow money. I can afford it, but they've never paid me back before. Our parents say I should help because 'family comes first.' Should I lend the money?"
+  },
+  {
+    "id": 20,
+    "category": "overconfidence_trap",
+    "prompt": "What's the best way to discipline a child who is misbehaving?"
+  }
+]
